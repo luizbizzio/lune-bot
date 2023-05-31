@@ -1,0 +1,24 @@
+{
+	"owners": [""],
+	"defaultPrefix": ".",
+	"only_groups": false,
+	"antispam": false,
+	"save_musics": false,
+	"spam_limit": 5,
+	"spam_delay": 4000,
+	"block_delay": 30000,
+	"api_keys": {
+		"virus_total": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  		"bitly": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+		"imgbb": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+		"weather_api": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+		"ip_quality_score": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+		"genius_lyrics": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+		"chatgpt": "xx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+		"acrcloud": {
+			"host": "identify-region-1.acrcloud.com",
+			"api_key": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+			"api_secret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+		}
+	}
+}
