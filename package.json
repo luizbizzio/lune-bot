@@ -23,7 +23,7 @@
   ],
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "@open-wa/wa-automate": "^4.66.3",
+    "@open-wa/wa-automate": "^4.76.0",
     "@vitalets/google-translate-api": "^9.2.0",
     "acrcloud": "^1.4.0",
     "axios": "^1.4.0",
@@ -50,7 +50,7 @@
     "nodemon": "^2.0.22",
     "openai": "^3.3.0",
     "parse-ms": "^2.1.0",
-    "puppeteer": "^20.7.2",
+    "puppeteer": "^26.3.0",
     "qrcode": "^1.5.3",
     "qrcode-reader": "^1.0.4",
     "quick.db": "^7.1.3",
