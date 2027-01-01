@@ -23,7 +23,7 @@
   ],
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "@open-wa/wa-automate": "^4.66.3",
+    "@open-wa/wa-automate": "^5.15.2",
     "@vitalets/google-translate-api": "^9.2.0",
     "acrcloud": "^1.4.0",
     "axios": "^1.4.0",
