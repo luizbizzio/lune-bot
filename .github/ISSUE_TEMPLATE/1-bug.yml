@@ -1,0 +1,17 @@
+name: Problem or note
+description: For others who still run the bot.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: '**Lune Bot has not been maintained since 2023.** Your report can help other people, but there will
+        be no fix.'
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead. Screenshots help. **Remove phone numbers
+        and API keys.**
+    validations:
+      required: true
